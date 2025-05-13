@@ -1,4 +1,3 @@
-## Key Performance Indicators
 ---
 
 | KPI  | Description                                                              |
