@@ -89,4 +89,21 @@ This system uses a combination of BLE, UART, Wi-Fi, and MQTT-based communication
    - PC updates M5 Core2 to show current temperature
    - LED toggled on nRF52840 DK base node
 
+
+
+## System Overview
+
+### Hardware Architecture (Block Diagram)
+
+<img src="https://github.com/user-attachments/assets/7ac5c687-7193-45ed-8a8e-c56cecdfcc29" alt="Block Diagram" width="800"/>
+
 ---
+
+### Data Flow Charts 
+
+<div style="display: flex; justify-content: space-between; gap: 20px;">
+  <img src="https://github.com/user-attachments/assets/586a19df-c812-4d86-a1a4-ed0f89eec76f" alt="Data Flow 1" width="400"/>
+  <img src="https://github.com/user-attachments/assets/32306545-1eec-4e72-9702-c1ef122a4e92" alt="Data Flow 2" width="400"/>
+</div>
+
+--
