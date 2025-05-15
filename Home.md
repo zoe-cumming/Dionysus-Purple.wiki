@@ -1,4 +1,4 @@
-# Project Description - Smart Environment Interaction System
+# Smart Environment Interaction System
 
 An intelligent, multi-sensor embedded system that responds to user gestures, audio cues, and environmental data in real time. The system is designed to detect claps, measure temperature, sense presence, and recognize hand gestures to control devices like a fan and update visual displays.
 
