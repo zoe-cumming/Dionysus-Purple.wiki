@@ -5,4 +5,7 @@
 ## Solutions
 - Configure BH1745 directly with I2C communication.           
 - Use a multi-threaded approach for collecting image data and sending it via a TCP socket. Once this was set up, save the image data on the PC side to use as training data.               
-- Use direct-GPIO communication between the ESP32C3 DK and the Disco L475 IOT01, treating the ESP32C3 DK as the fan (servo) controller and the Disco L475 IOT01 as the fan (servo) actuator.           
+- Use direct-GPIO communication between the ESP32C3 DK and the Disco L475 IOT01, treating the ESP32C3 DK as the fan (servo) controller and the Disco L475 IOT01 as the fan (servo) actuator.     
+## Improvements
+- Choose boards that are all WiFi enabled.    
+- Reduce latency in displays.              
