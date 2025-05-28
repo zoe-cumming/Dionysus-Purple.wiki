@@ -1,6 +1,6 @@
 ## Challenges
 - Light sensor on Thingy52 (BH1745) had no driver.          
-- ESP32-S3-EYE received on 22/05, leaving just one week to set up the camera and collect sufficient training data on this device.            
+- ESP32-S3-EYE received on Thursday 22 May, leaving just one week to set up the camera and collect sufficient training data on this device.            
 - Unable to configure PWM signal on ESP32C3 DK (Zephyr samples not working, pin constantly low).               
 ## Solutions
 - Configure BH1745 directly with I2C communication.           
