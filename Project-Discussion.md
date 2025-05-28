@@ -1,8 +1,8 @@
 ## Challenges
-Light sensor on Thingy52 (BH1745) had no driver.          
-ESP32-S3-EYE received on 22/05, leaving just one week to set up the camera and collect sufficient training data on this device.            
-Unable to configure PWM signal on ESP32C3 DK (Zephyr samples not working, pin constantly low).               
+- Light sensor on Thingy52 (BH1745) had no driver.          
+- ESP32-S3-EYE received on 22/05, leaving just one week to set up the camera and collect sufficient training data on this device.            
+- Unable to configure PWM signal on ESP32C3 DK (Zephyr samples not working, pin constantly low).               
 ## Solutions
-Configure BH1745 directly with I2C communication.           
-Use a multi-threaded approach for collecting image data and sending it via a TCP socket. Once this was set up, use it to collect image data for training.           
-Use direct-GPIO communication between the ESP32C3 DK and the Disco L475 IOT01, treating the ESP32C3 DK as the fan (servo) controller and the Disco L475 IOT01 as the fan (servo) actuator.           
+- Configure BH1745 directly with I2C communication.           
+- Use a multi-threaded approach for collecting image data and sending it via a TCP socket. Once this was set up, use it to collect image data for training.           
+- Use direct-GPIO communication between the ESP32C3 DK and the Disco L475 IOT01, treating the ESP32C3 DK as the fan (servo) controller and the Disco L475 IOT01 as the fan (servo) actuator.           
