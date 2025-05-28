@@ -8,4 +8,5 @@
 - Use direct-GPIO communication between the ESP32C3 DK and the Disco L475 IOT01, treating the ESP32C3 DK as the fan (servo) controller and the Disco L475 IOT01 as the fan (servo) actuator.     
 ## Improvements
 - Choose boards that are all WiFi enabled.    
-- Reduce latency in displays.              
+- Reduce latency in displays.          
+- Improve image quality (consistently high quality image data).         
